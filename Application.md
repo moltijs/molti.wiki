@@ -22,14 +22,14 @@ const myApp = new Application({
 });
 ```
 
-### controllers
+#### controllers
 
 `Controller[]` defaults to `[]`
 
 
 An array of `Controller`s. Each controller will be attached to this application and will be made publicly available
 
-### errorHandler
+#### errorHandler
 
 `function`
 
@@ -41,55 +41,55 @@ An express handler for handling ALL errors outputted from the application. The d
 ```
 It is highly recommended that you implement a different error handler for production usage as stack traces could potentially be leaked to the client.
 
-### name
+#### name
 
 `string` defaults to `"No name"`
 
 What the application is called when viewing the documentation.
 
-### description
+#### description
 
 `string` defaults to `"No name"`
 
 What the application does when viewing the documentation
 
-### version
+#### version
 
 `string` defaults to `"0.0.0"`
 
 What version the API is on when viewing the documentation
 
-### host
+#### host
 
 `string` defaults to `"localhost"`
 
 Name of the host for the documentation
 
-### schemes
+#### schemes
 
 `string[]` defaults to `["https", "http"]`
 
 What protocols this API listens on
 
-### scheme
+#### scheme
 
 `string` defaults to `"https"`
 
 What is the default scheme that should be used when accessing the API
 
-### produces
+#### produces
 
 `string` defaults to `["application/json"]`
 
 What formats does this API produce
 
-### docsPath
+#### docsPath
 
 `string` defaults to `"/docs/"`
 
 Where the generated documentation will be accessed from
 
-### definitions
+#### definitions
 
 `object` defaults to `{}`
 
@@ -97,18 +97,18 @@ The json-schema compliant models that the API produces
 
 ## Methods
 
-### Controller
+#### Controller
 
 Returns the `Controller` class
 
-### Handler
+#### Handler
 
 Returns the `Handler` class
 
-### Parameter
+#### Parameter
 
 Returns the `Parameter` class
 
-### Response
+#### Response
 
 Returns the `Response` class
