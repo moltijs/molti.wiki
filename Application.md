@@ -5,8 +5,6 @@ The `Application` class is comparable to an express app and is access via
 const Application = require('molti');
 ```
 
-The application extends an express app within the constructor. So all of the methods available in an express application are available from a new `Application`
-
 ## Constructor
 
 The constructor for the `Application` class accepts an object as the parameter
@@ -95,20 +93,24 @@ Where the generated documentation will be accessed from
 
 The json-schema compliant models that the API produces
 
-## Methods
+## Instance methods
 
-#### Controller
+The application extends an express app within the constructor. So all of the methods available in an express application are available from a new `Application`. See [express](https://expressjs.com/en/4x/api.html)'s documentation
+
+## Class methods
+
+#### `Application#Controller`
 
 Returns the `Controller` class
 
-#### Handler
+#### `Application#Handler`
 
 Returns the `Handler` class
 
-#### Parameter
+#### `Application#Parameter`
 
 Returns the `Parameter` class
 
-#### Response
+#### `Application#Response`
 
 Returns the `Response` class
